@@ -16,10 +16,10 @@ Production Netlify deployment configuration via version-controlled `netlify.toml
 When this skill is active in an AI coding agent (`Cursor`, `Claude Code`, `Windsurf`, `OpenCode`, `Codex`, or `Cline`), run the bundled `check-netlify.mjs --json` workspace diagnostic script from the project root as Step 1 before generating, refactoring, or reviewing code:
 
 ```console
-node .agents/skills/netlify/scripts/check-netlify.mjs --json || node "$HOME/.agents/skills/netlify/scripts/check-netlify.mjs" --json || node "%USERPROFILE%/.agents/skills/netlify/scripts/check-netlify.mjs" --json || node .claude/skills/netlify/scripts/check-netlify.mjs --json || node .cursor/skills/netlify/scripts/check-netlify.mjs --json
+node .agents/skills/netlify/scripts/check-netlify.mjs --json
 ```
 
-*(Resolves both project-local installs at `.agents/skills/netlify/scripts/check-netlify.mjs`, `.claude/skills/netlify/scripts/check-netlify.mjs`, `.cursor/skills/netlify/scripts/check-netlify.mjs` and global `-g` installs at `~/.agents/skills/netlify/`.)*
+*(If installed under Claude Code or Cursor project paths, run `node .claude/skills/netlify/scripts/check-netlify.mjs --json` or `node .cursor/skills/netlify/scripts/check-netlify.mjs --json`; for global `-g` installs, run `node <skill-dir>/scripts/check-netlify.mjs --json` using the directory of this `SKILL.md` file.)*
 
 ## When to Use
 
