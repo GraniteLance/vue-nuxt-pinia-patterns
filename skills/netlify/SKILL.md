@@ -11,6 +11,16 @@ metadata:
 
 Production Netlify deployment configuration via version-controlled `netlify.toml`, context-specific build settings, Edge Function routing, immutable asset headers, and explicit SPA/API redirect precedence.
 
+## Workspace & Compiler Baseline Check (Step 1)
+
+When this skill is active in an AI coding agent (`Cursor`, `Claude Code`, `Windsurf`, `OpenCode`, `Codex`, or `Cline`), run the bundled `check-netlify.mjs --json` workspace diagnostic script from the project root as Step 1 before generating, refactoring, or reviewing code:
+
+```console
+node .agents/skills/netlify/scripts/check-netlify.mjs --json || node "$HOME/.agents/skills/netlify/scripts/check-netlify.mjs" --json || node "%USERPROFILE%/.agents/skills/netlify/scripts/check-netlify.mjs" --json || node .claude/skills/netlify/scripts/check-netlify.mjs --json || node .cursor/skills/netlify/scripts/check-netlify.mjs --json
+```
+
+*(Resolves both project-local installs at `.agents/skills/netlify/scripts/check-netlify.mjs`, `.claude/skills/netlify/scripts/check-netlify.mjs`, `.cursor/skills/netlify/scripts/check-netlify.mjs` and global `-g` installs at `~/.agents/skills/netlify/`.)*
+
 ## When to Use
 
 Apply this skill when working on tasks involving:
@@ -19,16 +29,6 @@ Apply this skill when working on tasks involving:
 - Configuring Netlify Edge Functions (`[[edge_functions]]`), serverless bundlers (`esbuild`), and API proxy redirects
 - Enforcing strict CSP, HSTS, immutable hashed-asset caching, and preview `X-Robots-Tag: noindex` headers
 - Testing redirects, functions, and environment scopes locally with `netlify dev` before deploy promotion
-
-## Workspace & Compiler Baseline Check (Step 1)
-
-When this skill is active in an AI coding agent (`Cursor`, `Claude Code`, `Windsurf`, `OpenCode`, `Codex`, or `Cline`), immediately run the bundled `check-netlify.mjs --json` workspace diagnostic script from the project root as Step 1 before generating, refactoring, or reviewing code:
-
-```console
-node .agents/skills/netlify/scripts/check-netlify.mjs --json || node .claude/skills/netlify/scripts/check-netlify.mjs --json || node .cursor/skills/netlify/scripts/check-netlify.mjs --json
-```
-
-*(Automatically resolves whether the skill is installed at `.agents/skills/netlify/scripts/check-netlify.mjs`, `.claude/skills/netlify/scripts/check-netlify.mjs`, or `.cursor/skills/netlify/scripts/check-netlify.mjs`.)*
 
 ## Architecture & Implementation Rules
 

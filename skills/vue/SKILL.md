@@ -11,6 +11,16 @@ metadata:
 
 Production Vue 3.5 Single File Component engineering with typed `<script setup lang="ts">`, `defineModel`, `shallowRef` performance discipline, `onWatcherCleanup` cancellation, and scoped styles.
 
+## Workspace & Compiler Baseline Check (Step 1)
+
+When this skill is active in an AI coding agent (`Cursor`, `Claude Code`, `Windsurf`, `OpenCode`, `Codex`, or `Cline`), run the bundled `check-vue.mjs --json` workspace diagnostic script from the project root as Step 1 before generating, refactoring, or reviewing code:
+
+```console
+node .agents/skills/vue/scripts/check-vue.mjs --json || node "$HOME/.agents/skills/vue/scripts/check-vue.mjs" --json || node "%USERPROFILE%/.agents/skills/vue/scripts/check-vue.mjs" --json || node .claude/skills/vue/scripts/check-vue.mjs --json || node .cursor/skills/vue/scripts/check-vue.mjs --json
+```
+
+*(Resolves both project-local installs at `.agents/skills/vue/scripts/check-vue.mjs`, `.claude/skills/vue/scripts/check-vue.mjs`, `.cursor/skills/vue/scripts/check-vue.mjs` and global `-g` installs at `~/.agents/skills/vue/`.)*
+
 ## When to Use
 
 Apply this skill when working on tasks involving:
@@ -19,16 +29,6 @@ Apply this skill when working on tasks involving:
 - Preventing async watcher race conditions cleanly with Vue 3.5 `onWatcherCleanup` and `AbortController`
 - Optimizing large tables and external object graphs using `shallowRef` and pure `computed` derivations
 - Organizing reusable stateful logic into composable functions (`use*`) with deterministic lifecycle teardown
-
-## Workspace & Compiler Baseline Check (Step 1)
-
-When this skill is active in an AI coding agent (`Cursor`, `Claude Code`, `Windsurf`, `OpenCode`, `Codex`, or `Cline`), immediately run the bundled `check-vue.mjs --json` workspace diagnostic script from the project root as Step 1 before generating, refactoring, or reviewing code:
-
-```console
-node .agents/skills/vue/scripts/check-vue.mjs --json || node .claude/skills/vue/scripts/check-vue.mjs --json || node .cursor/skills/vue/scripts/check-vue.mjs --json
-```
-
-*(Automatically resolves whether the skill is installed at `.agents/skills/vue/scripts/check-vue.mjs`, `.claude/skills/vue/scripts/check-vue.mjs`, or `.cursor/skills/vue/scripts/check-vue.mjs`.)*
 
 ## Architecture & Implementation Rules
 

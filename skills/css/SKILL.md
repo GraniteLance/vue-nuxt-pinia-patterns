@@ -11,6 +11,16 @@ metadata:
 
 Production modern CSS architecture using explicit `@layer` cascade ordering, semantic OKLCH design tokens, `@container` responsive components, logical spacing properties, and reduced-motion accessibility guards.
 
+## Workspace & Compiler Baseline Check (Step 1)
+
+When this skill is active in an AI coding agent (`Cursor`, `Claude Code`, `Windsurf`, `OpenCode`, `Codex`, or `Cline`), run the bundled `check-css.mjs --json` workspace diagnostic script from the project root as Step 1 before generating, refactoring, or reviewing code:
+
+```console
+node .agents/skills/css/scripts/check-css.mjs --json || node "$HOME/.agents/skills/css/scripts/check-css.mjs" --json || node "%USERPROFILE%/.agents/skills/css/scripts/check-css.mjs" --json || node .claude/skills/css/scripts/check-css.mjs --json || node .cursor/skills/css/scripts/check-css.mjs --json
+```
+
+*(Resolves both project-local installs at `.agents/skills/css/scripts/check-css.mjs`, `.claude/skills/css/scripts/check-css.mjs`, `.cursor/skills/css/scripts/check-css.mjs` and global `-g` installs at `~/.agents/skills/css/`.)*
+
 ## When to Use
 
 Apply this skill when working on tasks involving:
@@ -19,16 +29,6 @@ Apply this skill when working on tasks involving:
 - Authoring perceptually uniform light/dark design tokens using `oklch()`, `color-mix(in oklch, ...)`, and `light-dark()`
 - Building self-contained responsive widgets with CSS `@container` size queries and `:has()` state styling
 - Enforcing logical CSS properties (`inline-size`, `padding-block`), `:focus-visible` outlines, and `prefers-reduced-motion`
-
-## Workspace & Compiler Baseline Check (Step 1)
-
-When this skill is active in an AI coding agent (`Cursor`, `Claude Code`, `Windsurf`, `OpenCode`, `Codex`, or `Cline`), immediately run the bundled `check-css.mjs --json` workspace diagnostic script from the project root as Step 1 before generating, refactoring, or reviewing code:
-
-```console
-node .agents/skills/css/scripts/check-css.mjs --json || node .claude/skills/css/scripts/check-css.mjs --json || node .cursor/skills/css/scripts/check-css.mjs --json
-```
-
-*(Automatically resolves whether the skill is installed at `.agents/skills/css/scripts/check-css.mjs`, `.claude/skills/css/scripts/check-css.mjs`, or `.cursor/skills/css/scripts/check-css.mjs`.)*
 
 ## Architecture & Implementation Rules
 
