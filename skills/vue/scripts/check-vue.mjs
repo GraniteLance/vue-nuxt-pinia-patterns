@@ -4,6 +4,7 @@
 // Repository Baseline Suite: GraniteLance/vue-nuxt-pinia-patterns (edition 1cc5d9ba9f5f)
 import fs from 'node:fs';
 import path from 'node:path';
+import strictest from '@tsconfig/strictest';
 
 const SKILL_SLUG = "vue";
 const SKILL_TITLE = "Vue";

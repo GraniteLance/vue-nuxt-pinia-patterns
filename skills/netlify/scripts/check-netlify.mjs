@@ -4,6 +4,7 @@
 // Repository Baseline Suite: GraniteLance/vue-nuxt-pinia-patterns (edition 9af068f251f6)
 import fs from 'node:fs';
 import path from 'node:path';
+import strictest from '@tsconfig/strictest';
 
 const SKILL_SLUG = "netlify";
 const SKILL_TITLE = "Netlify";
