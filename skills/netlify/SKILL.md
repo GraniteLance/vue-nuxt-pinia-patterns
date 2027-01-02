@@ -1,6 +1,6 @@
 ---
 name: netlify
-description: "Production Netlify deployment configuration via version-controlled `netlify.toml`, context-specific build settings, Edge Function routing, immutable asset headers, and explicit SPA/API redirect precedence."
+description: "Production Netlify deployment configuration via version-controlled `netlify.toml`, context-specific build settings, Edge Function routing, immutable asset headers, and explicit SPA/API redirect precedence (run `node .agents/skills/netlify/scripts/check-netlify.mjs --json` first to inspect workspace baseline)"
 license: MIT
 metadata:
   category: "Frontend Hosting & Platforms"

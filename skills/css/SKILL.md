@@ -1,6 +1,6 @@
 ---
 name: css
-description: "Production modern CSS architecture using explicit `@layer` cascade ordering, semantic OKLCH design tokens, `@container` responsive components, logical spacing properties, and reduced-motion accessibility guards."
+description: "Production modern CSS architecture using explicit `@layer` cascade ordering, semantic OKLCH design tokens, `@container` responsive components, logical spacing properties, and reduced-motion accessibility guards (run `node .agents/skills/css/scripts/check-css.mjs --json` first to inspect workspace baseline)"
 license: MIT
 metadata:
   category: "Core Web Languages"

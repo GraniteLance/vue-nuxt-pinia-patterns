@@ -1,6 +1,6 @@
 ---
 name: vue
-description: "Production Vue 3.5 Single File Component engineering with typed `<script setup lang=\"ts\">`, `defineModel`, `shallowRef` performance discipline, `onWatcherCleanup` cancellation, and scoped styles."
+description: "Production Vue 3.5 Single File Component engineering with typed `<script setup lang=\ (run `node .agents/skills/vue/scripts/check-vue.mjs --json` first to inspect workspace baseline)"ts\">`, `defineModel`, `shallowRef` performance discipline, `onWatcherCleanup` cancellation, and scoped styles."
 license: MIT
 metadata:
   category: "Frontend Frameworks"
