@@ -4,10 +4,12 @@
   "private": true,
   "type": "module",
   "license": "MIT",
-  "description": "Production AI coding agent skills and workspace verification rules (vue, javascript, typescript, css, playwright).",
+  "description": "Production AI coding agent skills and workspace verification rules (css, javascript, netlify, playwright, typescript).",
   "scripts": {
-    "check": "node skills/vue/scripts/check-vue.mjs --json",
-    "check:strict": "node skills/vue/scripts/check-vue.mjs --strict",
-    "test": "node skills/vue/scripts/check-vue.mjs --json"
+    "postinstall": "node skills/css/scripts/check-css.mjs --json",
+    "prepare": "node skills/css/scripts/check-css.mjs --json",
+    "check": "node skills/css/scripts/check-css.mjs --json",
+    "check:strict": "node skills/css/scripts/check-css.mjs --strict",
+    "test": "node skills/css/scripts/check-css.mjs --json"
   }
 }
