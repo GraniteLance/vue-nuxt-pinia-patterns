@@ -1,10 +1,15 @@
 {
-  "name": "@granitelance/netlify-check",
-  "version": "2.4.0",
+  "name": "netlify-skill-tools",
+  "version": "2.4.1",
   "private": true,
   "type": "module",
   "license": "MIT",
+  "scripts": {
+    "check": "node scripts/check-netlify.mjs --json",
+    "check:strict": "node scripts/check-netlify.mjs --strict",
+    "check:schema": "node scripts/check-netlify.mjs --schema"
+  },
   "dependencies": {
-    "@tsconfig/strictest": "^2.0.5"
+    "minimist": "^1.2.8"
   }
 }

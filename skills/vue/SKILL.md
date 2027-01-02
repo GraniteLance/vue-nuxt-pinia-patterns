@@ -4,7 +4,7 @@ description: "Production Vue 3.5 Single File Component engineering with typed `<
 license: MIT
 metadata:
   category: "Frontend Frameworks"
-  version: "2.4.0"
+  version: "2.4.1"
 ---
 
 # Vue

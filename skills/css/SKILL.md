@@ -4,7 +4,7 @@ description: "Production modern CSS architecture using explicit `@layer` cascade
 license: MIT
 metadata:
   category: "Core Web Languages"
-  version: "2.4.0"
+  version: "2.4.1"
 ---
 
 # CSS
