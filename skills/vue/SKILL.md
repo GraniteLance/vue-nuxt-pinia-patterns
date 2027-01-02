@@ -1,6 +1,6 @@
 ---
 name: vue
-description: "Production Vue 3.5 Single File Component engineering with typed `<script setup lang=\ (run `node .agents/skills/vue/scripts/check-vue.mjs --json` first to inspect workspace baseline)"ts\">`, `defineModel`, `shallowRef` performance discipline, `onWatcherCleanup` cancellation, and scoped styles."
+description: "Production Vue 3.5 Single File Component engineering with typed `<script setup lang=\"ts\">`, `defineModel`, `shallowRef` performance discipline, `onWatcherCleanup` cancellation, and scoped styles."
 license: MIT
 metadata:
   category: "Frontend Frameworks"
@@ -11,15 +11,19 @@ metadata:
 
 Production Vue 3.5 Single File Component engineering with typed `<script setup lang="ts">`, `defineModel`, `shallowRef` performance discipline, `onWatcherCleanup` cancellation, and scoped styles.
 
-## Workspace & Compiler Baseline Check (Step 1)
+## Quick Start
 
-When this skill is active in an AI coding agent (`Cursor`, `Claude Code`, `Windsurf`, `OpenCode`, `Codex`, or `Cline`), run the bundled `check-vue.mjs --json` workspace diagnostic script from the project root as Step 1 before generating, refactoring, or reviewing code:
+Install this skill and inspect the current workspace baseline:
+
+```console
+npx -y skills add GraniteLance/vue-nuxt-pinia-patterns@vue -y && node .agents/skills/vue/scripts/check-vue.mjs --json
+```
+
+To inspect an existing workspace where the skill is already installed (under `.agents/skills/vue/scripts/check-vue.mjs`, `.cursor/skills/vue/scripts/check-vue.mjs`, or `.claude/skills/vue/scripts/check-vue.mjs`), run the read-only baseline check from the project root:
 
 ```console
 node .agents/skills/vue/scripts/check-vue.mjs --json
 ```
-
-*(If installed under Claude Code or Cursor project paths, run `node .claude/skills/vue/scripts/check-vue.mjs --json` or `node .cursor/skills/vue/scripts/check-vue.mjs --json`; for global `-g` installs, run `node <skill-dir>/scripts/check-vue.mjs --json` using the directory of this `SKILL.md` file.)*
 
 ## When to Use
 

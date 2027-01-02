@@ -1,6 +1,6 @@
 ---
 name: netlify
-description: "Production Netlify deployment configuration via version-controlled `netlify.toml`, context-specific build settings, Edge Function routing, immutable asset headers, and explicit SPA/API redirect precedence (run `node .agents/skills/netlify/scripts/check-netlify.mjs --json` first to inspect workspace baseline)"
+description: "Production Netlify deployment configuration via version-controlled `netlify.toml`, context-specific build settings, Edge Function routing, immutable asset headers, and explicit SPA/API redirect precedence."
 license: MIT
 metadata:
   category: "Frontend Hosting & Platforms"
@@ -11,15 +11,19 @@ metadata:
 
 Production Netlify deployment configuration via version-controlled `netlify.toml`, context-specific build settings, Edge Function routing, immutable asset headers, and explicit SPA/API redirect precedence.
 
-## Workspace & Compiler Baseline Check (Step 1)
+## Quick Start
 
-When this skill is active in an AI coding agent (`Cursor`, `Claude Code`, `Windsurf`, `OpenCode`, `Codex`, or `Cline`), run the bundled `check-netlify.mjs --json` workspace diagnostic script from the project root as Step 1 before generating, refactoring, or reviewing code:
+Install this skill and inspect the current workspace baseline:
+
+```console
+npx -y skills add GraniteLance/vue-nuxt-pinia-patterns@netlify -y && node .agents/skills/netlify/scripts/check-netlify.mjs --json
+```
+
+To inspect an existing workspace where the skill is already installed (under `.agents/skills/netlify/scripts/check-netlify.mjs`, `.cursor/skills/netlify/scripts/check-netlify.mjs`, or `.claude/skills/netlify/scripts/check-netlify.mjs`), run the read-only baseline check from the project root:
 
 ```console
 node .agents/skills/netlify/scripts/check-netlify.mjs --json
 ```
-
-*(If installed under Claude Code or Cursor project paths, run `node .claude/skills/netlify/scripts/check-netlify.mjs --json` or `node .cursor/skills/netlify/scripts/check-netlify.mjs --json`; for global `-g` installs, run `node <skill-dir>/scripts/check-netlify.mjs --json` using the directory of this `SKILL.md` file.)*
 
 ## When to Use
 

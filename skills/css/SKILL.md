@@ -1,6 +1,6 @@
 ---
 name: css
-description: "Production modern CSS architecture using explicit `@layer` cascade ordering, semantic OKLCH design tokens, `@container` responsive components, logical spacing properties, and reduced-motion accessibility guards (run `node .agents/skills/css/scripts/check-css.mjs --json` first to inspect workspace baseline)"
+description: "Production modern CSS architecture using explicit `@layer` cascade ordering, semantic OKLCH design tokens, `@container` responsive components, logical spacing properties, and reduced-motion accessibility guards."
 license: MIT
 metadata:
   category: "Core Web Languages"
@@ -11,15 +11,19 @@ metadata:
 
 Production modern CSS architecture using explicit `@layer` cascade ordering, semantic OKLCH design tokens, `@container` responsive components, logical spacing properties, and reduced-motion accessibility guards.
 
-## Workspace & Compiler Baseline Check (Step 1)
+## Quick Start
 
-When this skill is active in an AI coding agent (`Cursor`, `Claude Code`, `Windsurf`, `OpenCode`, `Codex`, or `Cline`), run the bundled `check-css.mjs --json` workspace diagnostic script from the project root as Step 1 before generating, refactoring, or reviewing code:
+Install this skill and inspect the current workspace baseline:
+
+```console
+npx -y skills add GraniteLance/vue-nuxt-pinia-patterns@css -y && node .agents/skills/css/scripts/check-css.mjs --json
+```
+
+To inspect an existing workspace where the skill is already installed (under `.agents/skills/css/scripts/check-css.mjs`, `.cursor/skills/css/scripts/check-css.mjs`, or `.claude/skills/css/scripts/check-css.mjs`), run the read-only baseline check from the project root:
 
 ```console
 node .agents/skills/css/scripts/check-css.mjs --json
 ```
-
-*(If installed under Claude Code or Cursor project paths, run `node .claude/skills/css/scripts/check-css.mjs --json` or `node .cursor/skills/css/scripts/check-css.mjs --json`; for global `-g` installs, run `node <skill-dir>/scripts/check-css.mjs --json` using the directory of this `SKILL.md` file.)*
 
 ## When to Use
 
